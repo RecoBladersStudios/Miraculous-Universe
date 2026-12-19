@@ -26,6 +26,22 @@ window.MIRACULOUS_DATA = {
  {id:"wangfu",name:"Master Wang Fu",alias:"Guardian",type:"guardian",emoji:"📿",kwami:"—",power:"Miraculous knowledge",desc:"A former Guardian who trained Marinette and Adrien and entrusted them with their Miraculouses.",tags:["Guardian","Miracle Box"]},
  {id:"marinette-civ",name:"Marinette Dupain-Cheng",alias:"Civilian identity",type:"civilian",emoji:"🎀",kwami:"—",power:"Creativity",desc:"A student at Collège Françoise-Dupont who dreams of becoming a fashion designer.",tags:["Civilian identity"]},
  {id:"adrien-civ",name:"Adrien Agreste",alias:"Civilian identity",type:"civilian",emoji:"✨",kwami:"—",power:"Modelling",desc:"A student and fashion model, and the civilian identity of Cat Noir.",tags:["Civilian identity"]}
+,
+ {"id":"stormy-weather","name":"Aurore Boréale","alias":"Stormy Weather","type":"akumatized","emoji":"🌪️","kwami":"—","power":"Weather control","desc":"An akumatized weather presenter who can control weather conditions.","tags":["Season 1","Akumatized villain"]},
+ {"id":"bubbler","name":"Nino Lahiffe","alias":"The Bubbler","type":"akumatized","emoji":"🫧","kwami":"—","power":"Bubble generation","desc":"Nino's akumatized form, able to trap people in bubbles.","tags":["Season 1","Akumatized villain"]},
+ {"id":"timebreaker","name":"Alix Kubdel","alias":"Timebreaker","type":"akumatized","emoji":"⏱️","kwami":"—","power":"Time absorption","desc":"Alix's akumatized form, moving at extreme speed and stealing time.","tags":["Season 1","Akumatized villain"]},
+ {"id":"pharaoh","name":"Jalil Kubdel","alias":"The Pharaoh","type":"akumatized","emoji":"𓂀","kwami":"—","power":"Ancient Egyptian powers","desc":"An akumatized villain who uses powers drawn from ancient Egyptian mythology.","tags":["Season 1","Akumatized villain"]},
+ {"id":"mr-pigeon","name":"Xavier Ramier","alias":"Mr. Pigeon","type":"akumatized","emoji":"🕊️","kwami":"—","power":"Pigeon control","desc":"A recurring akumatized villain who commands flocks of pigeons.","tags":["Recurring villain"]},
+ {"id":"lady-wifi","name":"Alya Césaire","alias":"Lady Wifi","type":"akumatized","emoji":"📱","kwami":"—","power":"Technology and teleportation","desc":"Alya's akumatized form, able to teleport and interfere with technology.","tags":["Season 1","Akumatized villain"]},
+ {"id":"evillustrator","name":"Nathaniel Kurtzberg","alias":"The Evillustrator","type":"akumatized","emoji":"✏️","kwami":"—","power":"Drawing objects into existence","desc":"An akumatized artist whose drawings become real.","tags":["Season 1","Akumatized villain"]},
+ {"id":"rog ercop","name":"Roger Raincomprix","alias":"Rogercop","type":"akumatized","emoji":"🚨","kwami":"—","power":"Police-themed powers","desc":"An akumatized police officer.","tags":["Season 1","Akumatized villain"]},
+ {"id":"horrificator","name":"Mylène Haprèle","alias":"Horrificator","type":"akumatized","emoji":"👾","kwami":"—","power":"Fear-based growth","desc":"Mylène's akumatized form, growing stronger and larger when frightened.","tags":["Season 1","Akumatized villain"]},
+ {"id":"dark-cupid","name":"Kim Ature","alias":"Dark Cupid","type":"akumatized","emoji":"💘","kwami":"—","power":"Dark arrows","desc":"Kim's akumatized form, whose arrows spread hostility.","tags":["Season 1","Akumatized villain"]},
+ {"id":"collector","name":"Gabriel Agreste","alias":"The Collector","type":"akumatized","emoji":"📖","kwami":"—","power":"Trapping people in a book","desc":"Gabriel's akumatized form, able to trap people and objects inside a book.","tags":["Season 2","Akumatized villain"]},
+ {"id":"prime-queen","name":"Nadia Chamack","alias":"Prime Queen","type":"akumatized","emoji":"📺","kwami":"—","power":"Illusion and broadcasting","desc":"An akumatized news presenter who uses broadcast technology in her schemes.","tags":["Season 2","Akumatized villain"]},
+ {"id":"glaciator","name":"André","alias":"Glaciator","type":"akumatized","emoji":"🍦","kwami":"—","power":"Ice powers","desc":"An akumatized ice-cream maker with freezing powers.","tags":["Season 2","Akumatized villain"]},
+ {"id":"despair-bear","name":"Jean","alias":"Despair Bear","type":"akumatized","emoji":"🧸","kwami":"—","power":"Control through touch","desc":"Chloé's butler, akumatized into Despair Bear.","tags":["Season 2","Akumatized villain"]},
+ {"id":"troublemaker","name":"Penny Rolling","alias":"Troublemaker","type":"akumatized","emoji":"🎸","kwami":"—","power":"Intangibility","desc":"An akumatized assistant who can become intangible.","tags":["Season 2","Akumatized villain"]}
  ],
  kwamis:[
  {name:"Tikki",concept:"Creation",jewel:"Ladybug earrings",emoji:"🐞",desc:"The kwami of Creation, partnered with the Ladybug Miraculous."},
@@ -46,7 +62,8 @@ window.MIRACULOUS_DATA = {
  {name:"Ziggy",concept:"Passion",jewel:"Goat hair clips",emoji:"🐐",desc:"The kwami of Passion, linked to the Goat Miraculous."},
  {name:"Barkk",concept:"Adoration",jewel:"Dog collar",emoji:"🐶",desc:"The kwami of Adoration, linked to the Dog Miraculous."},
  {name:"Daizzi",concept:"Jubilation",jewel:"Pig anklet",emoji:"🐷",desc:"The kwami of Jubilation, linked to the Pig Miraculous."},
- {name:"Orikko",concept:"Pretension",jewel:"Rooster thumb ring",emoji:"🐓",desc:"The kwami of Pretension, linked to the Rooster Miraculous."}
+ {name:"Orikko",concept:"Pretension",jewel:"Rooster thumb ring",emoji:"🐓",desc:"The kwami of Pretension, linked to the Rooster Miraculous."},
+ {name:"Gimmi",concept:"Reality",jewel:"—",emoji:"✨",desc:"The kwami of Reality, representing the union of Creation and Destruction."}
  ],
  jewels:[
  {name:"Ladybug Miraculous",kwami:"Tikki",concept:"Creation",form:"Earrings",power:"Lucky Charm",emoji:"🐞",desc:"Creates a useful object that guides the holder toward solving a challenge. Ladybug can also purify akumas and restore damage with Miraculous Ladybug."},
@@ -60,6 +77,13 @@ window.MIRACULOUS_DATA = {
  {name:"Dragon Miraculous",kwami:"Longg",concept:"Perfection",form:"Choker",power:"Elemental transformation",emoji:"🐉",desc:"Grants transformations associated with wind, water and lightning."},
  {name:"Rabbit Miraculous",kwami:"Fluff",concept:"Evolution",form:"Pocket watch",power:"Burrow",emoji:"🐇",desc:"Opens a passage through time."},
  {name:"Horse Miraculous",kwami:"Kaalki",concept:"Migration",form:"Glasses",power:"Voyage",emoji:"🐴",desc:"Creates portals between locations."},
- {name:"Monkey Miraculous",kwami:"Xuppu",concept:"Derision",form:"Circlet",power:"Uproar",emoji:"🐒",desc:"Creates an object that disrupts a target's superpower."}
+ {name:"Monkey Miraculous",kwami:"Xuppu",concept:"Derision",form:"Circlet",power:"Uproar",emoji:"🐒",desc:"Creates an object that disrupts a target's superpower."},
+ {"name":"Mouse Miraculous","kwami":"Mullo","concept":"Multiplication","form":"Pendant","power":"Multitude","emoji":"🐭","desc":"Allows the holder to split into many small copies."},
+ {"name":"Tiger Miraculous","kwami":"Roaar","concept":"Exaltation","form":"Bracelet","power":"Clout","emoji":"🐯","desc":"Channels a powerful energy strike."},
+ {"name":"Ox Miraculous","kwami":"Stompp","concept":"Determination","form":"Nose ring","power":"Resistance","emoji":"🐂","desc":"Grants resistance to external powers."},
+ {"name":"Goat Miraculous","kwami":"Ziggy","concept":"Passion","form":"Hair clips","power":"Genesis","emoji":"🐐","desc":"Creates an object chosen by the holder."},
+ {"name":"Dog Miraculous","kwami":"Barkk","concept":"Adoration","form":"Collar","power":"Fetch","emoji":"🐶","desc":"Marks an object and allows the holder to retrieve it."},
+ {"name":"Pig Miraculous","kwami":"Daizzi","concept":"Jubilation","form":"Anklet","power":"Gift","emoji":"🐷","desc":"Shows a target their greatest desire."},
+ {"name":"Rooster Miraculous","kwami":"Orikko","concept":"Pretension","form":"Thumb ring","power":"Sublimation","emoji":"🐓","desc":"Grants a special power selected by the holder within the power's limits."}
  ]
 };
